@@ -53,19 +53,21 @@ Use `python -m http.server 8000` if `py` is not available. Internet access is ne
 
 | Asset | Type | Used in | Description / accessible text |
 | --- | --- | --- | --- |
-| `yogaimg1.webp` | Image | `yogafitness.html` | Hero image on the landing page. HTML alt text: `yoga`. Also linked as a full-size image. |
-| `yoga.webp` | Image | `style.css` | Yoga-themed CSS hero background defined for `.yogaimg`; no HTML alt text because it is a background image. |
-| `yogaimg2.jpg` | Image | `yogafitness.html` | Benefit card for yoga, placed with the “Benefits of Yoga” section. HTML alt text: `yoga benefits`. |
-| `meditation.jpg` | Image | `yogafitness.html` | Benefit card for meditation, placed with the “Benefits of meditation” section. HTML alt text: `meditation benefits`. |
-| `diet.jpg` | Image | `yogafitness.html` | Benefit card for diet, placed with the “Benefits of diet” section. HTML alt text: `diet benefits`. |
-| `yoga_group.webp` | Image | `aboutus.html` | Group photo used beside the “Why Join Us?” list. HTML alt text: `Yoga group`. |
-| `padmasanaimage.webp` | Image | `live.html` | Padmasana pose reference shown with the figure caption `Padmasana`. HTML alt text: `padmasana`. |
+| `yogaimg1.webp` | Image | `yogafitness.html` | Hero image of a group yoga class in a sunlit studio. HTML alt text: `Group yoga class practicing together in a sunlit studio`. Also linked as a full-size image. |
+| `yoga.webp` | Image | `style.css` | Calm group yoga background defined for `.yogaimg`; no HTML alt text because it is a background image. |
+| `yogaimg2.jpg` | Image | `yogafitness.html` | Benefit card for yoga showing a woman practicing on a mat. HTML alt text: `Woman practicing yoga for flexibility and strength`. |
+| `meditation.jpg` | Image | `yogafitness.html` | Benefit card for meditation showing a woman meditating by a river. HTML alt text: `Woman meditating beside a calm river`. |
+| `diet.jpg` | Image | `yogafitness.html` | Benefit card for diet showing a colorful salad bowl. HTML alt text: `Fresh colorful salad bowl for healthy eating`. |
+| `yoga_group.webp` | Image | `aboutus.html` | Group photo used beside the “Why Join Us?” list. HTML alt text: `Diverse yoga group practicing together in a sunlit studio`. |
+| `padmasanaimage.webp` | Image | `live.html` | Padmasana pose reference shown with the figure caption `Padmasana`. HTML alt text: `Woman sitting in Padmasana, the lotus pose`. |
 | `padmasanavideo.mp4` | Video | `live.html` | Local MP4 demonstration for the Padmasana pose, shown with playback controls. No captions or transcript are provided. |
-| `vrik.jfif` | Image | `live.html` | Vrikshasana, or Tree Pose, reference shown with the figure caption `vrikasna`. HTML alt text: `vrikasna`. |
-| `ut.jfif` | Image | `live.html` | Uttanasana, or standing forward bend, reference in the pose description section. HTML alt text: `uttanasana`. |
-| `yogacert1.webp` | Image | `cert.html` | Certificate sample in the “National yoga Certified center” card. HTML alt text: `Sample Certificate`. |
-| `yogacert2.jfif` | Image | `cert.html` | Certificate sample in the “Fitness Trainer Certification” card. HTML alt text: `Sample Certificate`. |
-| `loginbg.jpeg` | Image | `style.css`, `login.html` | CSS background image for the login page; no HTML alt text because it is a background image. |
+| `vrik.jfif` | Image | `live.html` | Vrikshasana, or Tree Pose, reference shown with the figure caption `Vrikshasana (Tree Pose)`. HTML alt text: `Woman balancing in Vrikshasana, the tree pose`. |
+| `ut.jfif` | Image | `live.html` | Uttanasana, or standing forward bend, reference in the pose description section. HTML alt text: `Woman folding forward in Uttanasana, the standing forward bend`. |
+| `yogacert1.webp` | Image | `cert.html` | Certificate sample in the “Nationally Certified Yoga Center” card. HTML alt text: `Yoga instructor certification certificate sample`. |
+| `yogacert2.jfif` | Image | `cert.html` | Certificate sample in the “Fitness Trainer Certification” card. HTML alt text: `Fitness trainer certification certificate sample`. |
+| `loginbg.jpeg` | Image | `style.css`, `login.html` | Calm yoga studio background for the login page; no HTML alt text because it is a background image. |
+
+The photography is sourced from Pexels under the [Pexels License](https://www.pexels.com/license/) and cropped to the sizes used by the existing layout.
 
 ## Deployment
 
